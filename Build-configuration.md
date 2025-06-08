@@ -5,7 +5,7 @@ Currently used config settings
 
 > name: string -> name of the project, used for building <br />
 > std: string -> language standard used <br />
-> build_type: string -> build project to what ("exec" | "dll" | "plugin") <br />
+> build_type: string -> build project to what ("exec" | "dll" | "plugin" | "wasm") <br />
 
 </details>
 
