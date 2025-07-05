@@ -13,10 +13,11 @@
 <details>
 <summary>[build] : use for files</summary>
 
-> profile    : string       -> mode to build in ("debug" | "release") <br />
-> extra      : string       -> extra compilation flags                <br />
-> run_before : list[string] -> commands to run before compilation     <br />
-> run_after  : list[string] -> commands to run after compilation      <br />
+> profile    : string       -> mode to build in ("debug" | "release")       <br />
+> extra      : string       -> extra compilation flags                      <br />
+> ignore     : list[string] -> file extensions to ignore during compilation <br />
+> run_before : list[string] -> commands to run before compilation           <br />
+> run_after  : list[string] -> commands to run after compilation            <br />
 
 </details>
 
