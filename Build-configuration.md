@@ -13,6 +13,7 @@
 <details>
 <summary>[build] : use for files</summary>
 
+> output_name: string       -> filename for the binary output               <br />
 > profile    : string       -> mode to build in ("debug" | "release")       <br />
 > extra      : string       -> extra compilation flags                      <br />
 > ignore     : list[string] -> file extensions to ignore during compilation <br />
@@ -35,10 +36,10 @@
 <details>
 <summary>[build.global] : use from global files or other</summary>
 
-> compiler      : string       -> what compiler to use    <br />
-> wasm_compiler : string       -> compiler used for wasm com
-> libraries     : list[string] -> libraries used          <br />
-> dependencies  : list[string] -> global includes to use  <br />
+> compiler      : string       -> what compiler to use        <br />
+> wasm_compiler : string       -> compiler used for wasm com  <br />
+> libraries     : list[string] -> libraries used              <br />
+> dependencies  : list[string] -> global includes to use      <br />
 
 </details>
 
