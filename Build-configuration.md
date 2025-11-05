@@ -13,6 +13,7 @@
 <details>
 <summary>[build] : use for files</summary>
 
+> build_dr   : bool         -> build both debug and release intances        <br />
 > output_name: string       -> filename for the binary output               <br />
 > profile    : string       -> mode to build in ("debug" | "release")       <br />
 > extra      : string       -> extra compilation flags                      <br />
@@ -67,5 +68,13 @@
 > add      : string       -> add to build command                          <br />
 > sources  : list[string] -> directories including ***only*** source files <br />
 > includes : list[string] -> directories to include in compilation         <br />
+
+</details>
+
+<details>
+<summary>[zig.build] : support for zig compiler features</summary>
+
+> architectures : list[string] -> architectures to compile sepparately <br />
+> systems       : list[string] -> systems to compile sepparately       <br />
 
 </details>
